@@ -1,0 +1,1981 @@
+{
+	"info": {
+		"_postman_id": "2bdd4f14-e2f0-4375-895a-378fd4dcd616",
+		"name": "camera-store",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30515303"
+	},
+	"item": [
+		{
+			"name": "users",
+			"item": [
+				{
+					"name": "register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"ali.Ahmadi\",\r\n    \"email\": \"ali.ahmadi@gmail.com\",\r\n    \"password\": \"12345678\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/auth/signup",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"auth",
+								"signup"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "me",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/auth/getMe",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"auth",
+								"getMe"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"identifier\": \"saber__dev\",\r\n    \"password\": \"saber2013\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/auth/signin",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"auth",
+								"signin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"identifier\": \"saber__dev\",\r\n    \"password\": \"1234567s\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/auth/logout",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"auth",
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all-user",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/users",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"saber__dev\",\r\n    \"email\": \"saber.emaili1414@gmail.com\"\r\n    // \"currentPassword\": \"\",\r\n    // \"newPassword\": \"\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/users/68d9746b143d19ec964229a9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users",
+								"68d9746b143d19ec964229a9"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/users/690dd99abf384caabd8a98c2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users",
+								"690dd99abf384caabd8a98c2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "new-user",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"username\": \"newUser\",\r\n    \"email\": \"newuser@example.com\",\r\n    \"password\": \"securePass123\",\r\n    \"role\": \"author\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/users",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "change-role",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"role\": \"author\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/users/68dacb76ced9928f22eb5776",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users",
+								"68dacb76ced9928f22eb5776"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "products",
+			"item": [
+				{
+					"name": "products",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/products?page=1&limit=10",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "new-product",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "دوربین دیجیتال سونی مدل 45ds0",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "sonyDS450",
+									"type": "text"
+								},
+								{
+									"key": "count",
+									"value": "500",
+									"type": "text"
+								},
+								{
+									"key": "score",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "50000000",
+									"type": "text"
+								},
+								{
+									"key": "brand",
+									"value": "sony",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "این یک متن تستی است",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/img/image (3).png"
+								},
+								{
+									"key": "category",
+									"value": "6903a63c4eb8b8e9ae314022",
+									"type": "text"
+								},
+								{
+									"key": "additionalDetails",
+									"value": "[{\"key\":\"رنگ\",\"value\":\"سیاه\"}]",
+									"type": "text"
+								},
+								{
+									"key": "discountCode",
+									"value": "0",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-product",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "دوربین دیجیتال کانن مدل 890D",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "canon-m890",
+									"type": "text"
+								},
+								{
+									"key": "count",
+									"value": "200",
+									"type": "text"
+								},
+								{
+									"key": "score",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "20000000",
+									"type": "text"
+								},
+								{
+									"key": "brand",
+									"value": "canon",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "این یک متن تستی است برای دوربین کانون",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": [
+										"/C:/Users/Saber___Dev/Desktop/img/image.png",
+										"/C:/Users/Saber___Dev/Desktop/img/image (1).png"
+									]
+								},
+								{
+									"key": "category",
+									"value": "6903a6684eb8b8e9ae314027",
+									"type": "text"
+								},
+								{
+									"key": "additionalDetails",
+									"value": "[{\"key\":\"رنگ\",\"value\":\"سیاه\"}]",
+									"type": "text"
+								},
+								{
+									"key": "discountCode",
+									"value": "0",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/products/6906213865d05169801d3b24",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products",
+								"6906213865d05169801d3b24"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-product",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "دوربین دیجیتال سونی مدل 45ds",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "sonyDS45",
+									"type": "text"
+								},
+								{
+									"key": "count",
+									"value": "500",
+									"type": "text"
+								},
+								{
+									"key": "score",
+									"value": "5",
+									"type": "text"
+								},
+								{
+									"key": "price",
+									"value": "50000000",
+									"type": "text"
+								},
+								{
+									"key": "brand",
+									"value": "sony",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "این یک متن تستی است",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/img/image (3).png"
+								},
+								{
+									"key": "category",
+									"value": "6903a63c4eb8b8e9ae314022",
+									"type": "text"
+								},
+								{
+									"key": "additionalDetails",
+									"value": "[{\"key\":\"رنگ\",\"value\":\"سیاه\"}]",
+									"type": "text"
+								},
+								{
+									"key": "discountCode",
+									"value": "0",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/products/69064a5e65d05169801d3b43",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products",
+								"69064a5e65d05169801d3b43"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "onProduct",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/products/692351d201e97a06d89c6912",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products",
+								"692351d201e97a06d89c6912"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "related",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/products/6922dcbd6177e4ffcd182a82/related",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products",
+								"6922dcbd6177e4ffcd182a82",
+								"related"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "categories",
+			"item": [
+				{
+					"name": "categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/categories",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "new-category",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"sony\",\r\n    \"shortname\": \"sony-category\",\r\n    \"brand\": \"sony\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/categories",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-category",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"sony\",\r\n    \"shortname\": \"sony\",\r\n    \"brand\": \"sony\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/categories/6900fa1b2220cb896bcb73c7",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								"6900fa1b2220cb896bcb73c7"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-category",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/categories/6900fa1b2220cb896bcb73c7",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categories",
+								"6900fa1b2220cb896bcb73c7"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "comments",
+			"item": [
+				{
+					"name": "comments",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/comments?page=1&limit=5",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"comments"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "5"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "comment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"saber\",\r\n    \"email\": \"saber.karimi@gmail.com\",\r\n    \"score\": 5,\r\n    \"commentBody\": \"مقاله خوبی بود\",\r\n    \"article\": \"692c00d422eb732977e51630\"\r\n\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/comments",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"comments"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "answer",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"replyBody\": \"بله از طریق پشتیبانی اقدام کنید\",\r\n    \"replyAuthor\": \"مدریر سایت\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/comments/69118e7f5d32f21cb150cff1/replay",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"comments",
+								"69118e7f5d32f21cb150cff1",
+								"replay"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-comment",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"replyBody\": \"خوشحالم که از محصول ما راضی بودید\",\r\n    \"replyAuthor\": \"مدریر سایت\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/comments/6910c9f7fa893c56a50c0c7f",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"comments",
+								"6910c9f7fa893c56a50c0c7f"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "accept",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"amin\",\r\n    \"email\": \"amin.alipoor@gmail.com\",\r\n    \"body\": \"بد نبود\",\r\n    \"score\": 3,\r\n    \"product\": \"68a866ce85e83e910e7aac33\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/comments/6911a4715d32f21cb150d284",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"comments",
+								"6911a4715d32f21cb150d284"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reject",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/comments/6911a4715d32f21cb150d284",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"comments",
+								"6911a4715d32f21cb150d284"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "categoryArticle",
+			"item": [
+				{
+					"name": "categories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/categoryArticle",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categoryArticle"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create-category",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "categoryImage",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/1745671734852-01-min.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/categoryArticle",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categoryArticle"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-category",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد و فناوری",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/cat-2.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/categoryArticle/6912f903031419396adaab41",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categoryArticle",
+								"6912f903031419396adaab41"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleted",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/categoryArticle/6912f903031419396adaab41",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"categoryArticle",
+								"6912f903031419396adaab41"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "articles",
+			"item": [
+				{
+					"name": "articles",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "categoryImage",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/1745671734852-01-min.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/articles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"articles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create-article",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "اسنپدراگون ۸ الیت نسل ۵ معرفی شد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "qualcomm-snapdragon-8-elite-gen5",
+									"type": "text"
+								},
+								{
+									"key": "articleSummary",
+									"value": "پایان سلطنت اپل! اسنپدراگون ۸ الیت نسل ۵ با فرکانس ۴٫۶ گیگاهرتزی خود، برای اولین‌بار در تاریخ کوالکام سریع‌تر از تراشه‌ی آیفون ظاهر شد.",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "ساعاتی پیش در جزایر آفتابی هاوایی، کوالکام در رویداد سالانه‌ی Snapdragon Summit، از تراشه‌ی بسیار موردانتظار Snapdragon 8 Elite Gen 5 رونمایی کرد. این صرفاً به‌روزرسانی سالانه‌ی تراشه نیست؛ بلک اعلان جنگ مستقیم کوالکام به اپل است.\n\nکوالکام مدعی است که با تکیه‌بر معماری کاملاً سفارشی و جدید هسته‌های پردازشی Oryon Gen 3 نه‌تنها قدرتمندترین تراشه‌ی تاریخ خود را ساخته؛ بلکه برای اولین‌بار موفق شده تاج پادشاهی عملکرد تک‌هسته‌ای را از اپل برباید. در ادامه با زومیت همراه باشید تا با مشخصات دقیق تراشه و نتایج بنچمارک اعلامی از سوی کوالکام آشنا شویم.",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Downloads/01-Pixel-Count.jpg"
+								},
+								{
+									"key": "category",
+									"value": "6913711b528139b991e45a9a",
+									"type": "text"
+								},
+								{
+									"key": "release",
+									"value": "false",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/articles",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"articles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "releas-article",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "categoryImage",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/1745671734852-01-min.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/articles/6914714aa573f0b0fafff0ed",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"articles",
+								"6914714aa573f0b0fafff0ed"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-article",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "اسنپدراگون ۸ الیت نسل ۵ معرفی شد😍",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "qualcomm-snapdragon-8-elite-gen5",
+									"type": "text"
+								},
+								{
+									"key": "articleSummary",
+									"value": "ایان سلطنت اپل! اسنپدراگون ۸ الیت نسل ۵ با فرکانس ۴٫۶ گیگاهرتزی خود، برای اولین‌بار در تاریخ کوالکام سریع‌تر از تراشه‌ی آیفون ظاهر شد.x",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "ساعاتی پیش در جزایر آفتابی هاوایی، کوالکام در رویداد سالانه‌ی Snapdragon Summit، از تراشه‌ی بسیار موردانتظار Snapdragon 8 Elite Gen 5 رونمایی کرد. این صرفاً به‌روزرسانی سالانه‌ی تراشه نیست؛ بلک اعلان جنگ مستقیم کوالکام به اپل است.\nکوالکام مدعی است که با تکیه‌بر معماری کاملاً سفارشی و جدید هسته‌های پردازشی Oryon Gen 3 نه‌تنها قدرتمندترین تراشه‌ی تاریخ خود را ساخته؛ بلکه برای اولین‌بار موفق شده تاج پادشاهی عملکرد تک‌هسته‌ای را از اپل برباید. در ادامه با زومیت همراه باشید تا با مشخصات دقیق تراشه و نتایج بنچمارک اعلامی از سوی کوالکام آشنا شویم.x",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Downloads/Is-Bigger-Better-Popular-Camera-Sensors-Explored-TS_0.jpg"
+								},
+								{
+									"key": "category",
+									"value": "6913711b528139b991e45a9a",
+									"type": "text"
+								},
+								{
+									"key": "release",
+									"value": "false",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/articles/691616d85abeb6d0400516f3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"articles",
+								"691616d85abeb6d0400516f3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove-article",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title",
+									"value": "اسنپدراگون ۸ الیت نسل ۵ معرفی شد😍",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "qualcomm-snapdragon-8-elite-gen5",
+									"type": "text"
+								},
+								{
+									"key": "articleSummary",
+									"value": "ایان سلطنت اپل! اسنپدراگون ۸ الیت نسل ۵ با فرکانس ۴٫۶ گیگاهرتزی خود، برای اولین‌بار در تاریخ کوالکام سریع‌تر از تراشه‌ی آیفون ظاهر شد.x",
+									"type": "text"
+								},
+								{
+									"key": "description",
+									"value": "ساعاتی پیش در جزایر آفتابی هاوایی، کوالکام در رویداد سالانه‌ی Snapdragon Summit، از تراشه‌ی بسیار موردانتظار Snapdragon 8 Elite Gen 5 رونمایی کرد. این صرفاً به‌روزرسانی سالانه‌ی تراشه نیست؛ بلک اعلان جنگ مستقیم کوالکام به اپل است.\nکوالکام مدعی است که با تکیه‌بر معماری کاملاً سفارشی و جدید هسته‌های پردازشی Oryon Gen 3 نه‌تنها قدرتمندترین تراشه‌ی تاریخ خود را ساخته؛ بلکه برای اولین‌بار موفق شده تاج پادشاهی عملکرد تک‌هسته‌ای را از اپل برباید. در ادامه با زومیت همراه باشید تا با مشخصات دقیق تراشه و نتایج بنچمارک اعلامی از سوی کوالکام آشنا شویم.x",
+									"type": "text"
+								},
+								{
+									"key": "files",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Downloads/snapdragon-8-elite-gen-5-68d4acb0460ef708702942a2.jpg"
+								},
+								{
+									"key": "category",
+									"value": "6913711b528139b991e45a9a",
+									"type": "text"
+								},
+								{
+									"key": "release",
+									"value": "true",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/articles/6914714aa573f0b0fafff0ed",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"articles",
+								"6914714aa573f0b0fafff0ed"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "one-article",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/articles/692c00d422eb732977e51630",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"articles",
+								"692c00d422eb732977e51630"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "menus",
+			"item": [
+				{
+					"name": "menus",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "categoryImage",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/1745671734852-01-min.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/menus",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"menus"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "new-menu",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"تست\",\r\n    \"link\": \"/test\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/menus",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"menus"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-menu",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"صفحه اصلی\",\r\n    \"link\": \"/\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/menus/6917601b5db74aa622729664",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"menus",
+								"6917601b5db74aa622729664"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-menu",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"تست\",\r\n    \"link\": \"/test\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/menus/691767175db74aa622729697",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"menus",
+								"691767175db74aa622729697"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "notifications",
+			"item": [
+				{
+					"name": "notifications",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "categoryImage",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/1745671734852-01-min.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/notifications",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"notifications"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create-notification",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"جشنواره پاییزه شروع شد\",\r\n    \"link\": \"/\",\r\n    \"description\": \"جشنوراه پاییزه فروشگاه دوربین با 30 درصد تخفیف روی همه محصولات ایجاد شد\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/notifications",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"notifications"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-notification",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"بپا جانمونی😍\",\r\n    \"link\": \"/\",\r\n    \"description\": \"از تخفیف های زمستانمون خبر داری زود برو به فروشگاه سر بزن تا جا نموندی\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/notifications/69185bee4b996086368921ec",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"notifications",
+								"69185bee4b996086368921ec"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "remove-notification",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "categoryName",
+									"value": "اقتصاد",
+									"type": "text"
+								},
+								{
+									"key": "shortname",
+									"value": "economy-category",
+									"type": "text"
+								},
+								{
+									"key": "categoryImage",
+									"type": "file",
+									"src": "/C:/Users/Saber___Dev/Desktop/app/public/images/articles/1745671734852-01-min.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/notifications/69185cd94b99608636892246",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"notifications",
+								"69185cd94b99608636892246"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "festival",
+			"item": [
+				{
+					"name": "festival",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/festival",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "new-festival",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"تخفیفات هفتگی ما\",\r\n    \"description\": \"تخفیف ویژه \",\r\n    \"discountPercent\": 25,\r\n    \"startDate\": \"2025-11-17T00:00:00.000Z\",\r\n    \"endDate\": \"2025-11-27T00:00:00.000Z\",\r\n    \"product\": \"691ab31f9be2f9e85b63e210\",\r\n    \"category\": null\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/festival",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-festival",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"تخفیفات هفتگی ما\",\r\n    \"description\": \"\",\r\n    \"discountPercent\": 20,\r\n    \"startDate\": \"2025-11-20T00:00:00.000Z\",\r\n    \"endDate\": \"2025-11-25T00:00:00.000Z\",\r\n    \"product\": \"691ab56d9be2f9e85b63e231\",\r\n    \"category\": null,\r\n    \"isActive\": true\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/festival/691f4e0738f0cbbfc3d8f454",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival",
+								"691f4e0738f0cbbfc3d8f454"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-festival",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/festival/691def215b002fdb4704490d",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival",
+								"691def215b002fdb4704490d"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "cancel-festival",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"تخفیفات هفتگی ما\",\r\n    \"description\": \"تخفیف ویژه \",\r\n    \"discountPercent\": 45,\r\n    \"startDate\": \"2025-11-17T00:00:00.000Z\",\r\n    \"endDate\": \"2025-11-27T00:00:00.000Z\",\r\n    \"product\": \"691ab56d9be2f9e85b63e231\",\r\n    \"category\": null\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/festival/cancel/691ab56d9be2f9e85b63e231",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival",
+								"cancel",
+								"691ab56d9be2f9e85b63e231"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "festivals",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"جشنواره عمومی\",\r\n    \"description\": \"تخفیف ویژه روی همه محصولات\",\r\n    \"discountPercent\": 20,\r\n    \"startDate\": \"2025-11-18T00:00:00.000Z\",\r\n    \"endDate\": \"2025-11-27T00:00:00.000Z\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/festival/apply-to-all",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival",
+								"apply-to-all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "cancel-all-festival",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/festival/cancel/cancel-all",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"festival",
+								"cancel",
+								"cancel-all"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "coupon",
+			"item": [
+				{
+					"name": "coupon",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/coupon",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"coupon"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "coupon",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"discountCode\": \"BLACKFRIDAY2025\",\r\n    \"discountPercent\": 30,\r\n    \"count\": 3,\r\n    \"product\": \"691ab31f9be2f9e85b63e210\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/coupon",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"coupon"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "used-coupon",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"discountCode\": \"sony-20\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/coupon/use",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"coupon",
+								"use"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-coupon",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"discountCode\": \"sony-50\",\r\n    \"discountPercent\": 50,\r\n    \"count\": 5,\r\n    \"product\": \"691ab31f9be2f9e85b63e210\"\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/coupon/692092cc9faa78a040ff0441",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"coupon",
+								"692092cc9faa78a040ff0441"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-coupon",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/coupon/692096c52db5e069704bfd9d",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"coupon",
+								"692096c52db5e069704bfd9d"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "orders",
+			"item": [
+				{
+					"name": "orders",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "order-registration",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"علی\",\r\n  \"lastName\": \"کریمی\",\r\n  \"companyName\": \"\",\r\n  \"province\": \"تهران\",\r\n  \"city\": \"تهران\",\r\n  \"address\": \"تهران خیابان جردن- کوچه مهر\",\r\n  \"postalCode\": \"1234567890\",\r\n  \"phone\": \"09149879636\",\r\n  \"email\": \"ali.karimi100@gmail.com\",\r\n  \"description\": \"\",\r\n  \"couponCode\": \"code-25\",\r\n  \"product\": [\"6925926a74f97839b4277768\"],\r\n//   \"finalPrice\": 0\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "edit-order",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"firstName\": \"علی\",\r\n  \"lastName\": \"کریمی\",\r\n  \"companyName\": \"\",\r\n  \"province\": \"تهران\",\r\n  \"city\": \"تهران\",\r\n  \"address\": \"تهران خیابان جردن- کوچه مهر\",\r\n  \"postalCode\": \"1234567890\",\r\n  \"phone\": \"09149879636\",\r\n  \"email\": \"ali.karimi100@gmail.com\",\r\n  \"description\": \"لطفا دو عدد باطری اضافه + یک دستمال تمیز کننده لنز هم همراه سفارش ارسال بشه\",\r\n  \"product\": [\"69307055b8d54fa501fa6526\"]\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/orders/693140894ad9175c1d2fdab4",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								"693140894ad9175c1d2fdab4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete-order",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/orders/69328e09330d41792495cb4e",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								"69328e09330d41792495cb4e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "user-order",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/api/orders/userOrders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"orders",
+								"userOrders"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
